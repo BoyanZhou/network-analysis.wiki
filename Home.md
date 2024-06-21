@@ -1,4 +1,6 @@
 # Network Visualization
+### Code and example dataset
+A toy example is stored in "**Example_interaction_between_miRNA_and_protein.Rdata**" and the corresponding R code can be found in "**network_plot_example.Rmd**".
 
 **Suppose you have a network dataset in the format below**
 
@@ -8,16 +10,32 @@
 | mmu-miR-98-5p | Ints2 | -0.784 | 0.021 | down_regulated |
 | mmu-miR-98-5p | Rbpj | -0.843 | 0.008| down_regulated |
 
+The "Coefficient" indicates the correlation (e.g. Pearson correlation coefficient) between a miRNA and its potential target gene/protein, calculated from an upstream dataset. "Regulation" indicates whether miRNAs are up-regulated or down-regulated in cases.
+
 ## 1. Basic visualization by ggnet2
+Required R package: 
+<img src="https://github.com/BoyanZhou/network-analysis/assets/24690858/1233c594-af18-41e7-b7eb-e0f00b547926.jpeg" width="600" height="600" />
 
-
-
-<img src="https://github.com/BoyanZhou/network-analysis/assets/24690858/1233c594-af18-41e7-b7eb-e0f00b547926.jpeg" width="500" height="500" />
-
-
-
-
+Reference tutorial:
+https://cran.r-project.org/web/packages/ggnetwork/vignettes/ggnetwork.html
 ***
 
-## 2. Circos plots
+## 2. Circos plots (chord diagram)
+### 2.1 Basic chord diagram
+We also visualize the network results in a chord diagram. The width of the band indicates the correlation coefficient between a miRNA and a protein.
+
+<img src="https://github.com/BoyanZhou/network-analysis/assets/24690858/965ec442-836a-4a5f-b2db-85e491499ecf.png" width="600" height="600" />
+
+
+### 2.2 Modified chord diagram
+In some cases, we would like to label the names of miRNA and protein in different colors to indicate the direction of regulation. E.g., in the modified figure below, "red" means "up-regulation" and "blue" means "down-regulation". More tutorials can be found in the links below:
+1. https://jokergoo.github.io/circlize_book/book/the-chorddiagram-function.html
+2. https://r-graph-gallery.com/chord-diagram.html
+
+<img src="https://github.com/BoyanZhou/network-analysis/assets/24690858/57fb8a84-ccfa-4362-b0f8-d75e1e4ab726.png" width="600" height="600" />
+
+
+
+
+
 
