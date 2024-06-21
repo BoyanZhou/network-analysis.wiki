@@ -1,6 +1,6 @@
 # Network Visualization
 ### Code and example dataset
-A toy example is stored in "**Example_interaction_between_miRNA_and_protein.Rdata**" and the corresponding R code can be found in "**network_plot_example.Rmd**".
+A toy example is stored in "**Example_interaction_between_miRNA_and_protein.Rdata**". The corresponding R code can be found in "**network_plot_example.Rmd**".
 
 **Suppose you have a network dataset in the format below**
 
@@ -13,14 +13,17 @@ A toy example is stored in "**Example_interaction_between_miRNA_and_protein.Rdat
 The "Coefficient" indicates the correlation (e.g. Pearson correlation coefficient) between a miRNA and its potential target gene/protein, calculated from an upstream dataset. "Regulation" indicates whether miRNAs are up-regulated or down-regulated in cases.
 
 ## 1. Basic visualization by ggnet2
-Required R package: 
+Required R package: **GGally**, **ggnet2**, **network**
+
 <img src="https://github.com/BoyanZhou/network-analysis/assets/24690858/1233c594-af18-41e7-b7eb-e0f00b547926.jpeg" width="600" height="600" />
 
 Reference tutorial:
 https://cran.r-project.org/web/packages/ggnetwork/vignettes/ggnetwork.html
+
 ***
 
 ## 2. Circos plots (chord diagram)
+Required R package: **circlize**
 ### 2.1 Basic chord diagram
 We also visualize the network results in a chord diagram. The width of the band indicates the correlation coefficient between a miRNA and a protein.
 
