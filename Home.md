@@ -15,11 +15,7 @@ The "Coefficient" indicates the correlation (e.g. Pearson correlation coefficien
 ## 1. Basic visualization by ggnet2
 Required R package: **GGally**, **ggnet2**, **network**
 
-
-![network_plot_example](https://github.com/user-attachments/assets/415a3baf-51a9-4161-8f3b-521e96cf3cc5)
-
-
-<img src="https://github.com/user-attachments/assets/415a3baf-51a9-4161-8f3b-521e96cf3cc5.png" width="400" alt="Sample Image">
+<img src="https://github.com/user-attachments/assets/415a3baf-51a9-4161-8f3b-521e96cf3cc5.png" width="400" height="400" alt="Sample Image">
 
 Reference tutorial:
 https://cran.r-project.org/web/packages/ggnetwork/vignettes/ggnetwork.html
