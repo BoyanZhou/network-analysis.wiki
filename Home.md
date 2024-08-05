@@ -20,7 +20,8 @@ Required R package: **GGally**, **ggnet2**, **network**
 
 another plot  
 
-<img src="https://github.com/user-attachments/assets/7833cdec-5b15-4e35-bd6a-87055f5d3d28.jpeg" width="600" height="600" />
+<img src="https://github.com/user-attachments/assets/7833cdec-5b15-4e35-bd6a-87055f5d3d28.jpeg" width="600" height="600" >
+<img src="https://github.com/user/repository/blob/main/images/my-image.png" width="400" alt="Sample Image">
 
 Reference tutorial:
 https://cran.r-project.org/web/packages/ggnetwork/vignettes/ggnetwork.html
