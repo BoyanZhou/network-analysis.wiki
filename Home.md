@@ -17,7 +17,7 @@ Required R package: **GGally**, **ggnet2**, **network**
 
 ![network_plot_example](https://github.com/user-attachments/assets/b6ecf1c8-2ba3-4a85-950d-ba7ea4a6ec07)
 
-<img src="https://github.com/user-attachments/assets/b6ecf1c8-2ba3-4a85-950d-ba7ea4a6ec07.jpeg" width="600" height="600" />
+<img src="https://github.com/user-attachments/assets/b6ecf1c8-2ba3-4a85-950d-ba7ea4a6ec07.png" width="600" height="600" />
 
 Reference tutorial:
 https://cran.r-project.org/web/packages/ggnetwork/vignettes/ggnetwork.html
@@ -29,7 +29,7 @@ Required R package: **circlize**
 ### 2.1 Basic chord diagram
 We also visualize the network results in a chord diagram. The width of the band indicates the correlation coefficient between a miRNA and a protein.
 ![basic_chord_diagram_example](https://github.com/user-attachments/assets/41212a5a-4718-4f5c-b164-4e5ef8e7ceb0)
-<img src="https://github.com/BoyanZhou/network-analysis/assets/24690858/965ec442-836a-4a5f-b2db-85e491499ecf.png" width="600" height="600" />
+<img src="https://github.com/user-attachments/assets/41212a5a-4718-4f5c-b164-4e5ef8e7ceb0.png" width="600" height="600" />
 
 
 ### 2.2 Modified chord diagram
@@ -39,7 +39,7 @@ In some cases, we would like to label the names of miRNA and protein in differen
 
 ![modified_chord_diagram_example](https://github.com/user-attachments/assets/c682f59b-1708-4d86-8f62-a140db5a23e8)
 
-<img src="https://github.com/BoyanZhou/network-analysis/assets/24690858/57fb8a84-ccfa-4362-b0f8-d75e1e4ab726.png" width="600" height="600" />
+<img src="https://github.com/user-attachments/assets/c682f59b-1708-4d86-8f62-a140db5a23e8.png" width="600" height="600" />
 
 
 
