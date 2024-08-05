@@ -15,7 +15,7 @@ The "Coefficient" indicates the correlation (e.g. Pearson correlation coefficien
 ## 1. Basic visualization by ggnet2
 Required R package: **GGally**, **ggnet2**, **network**
 
-<img src="https://github.com/user-attachments/assets/415a3baf-51a9-4161-8f3b-521e96cf3cc5.png" width="400" height="400" alt="Sample Image">
+<img src="https://github.com/user-attachments/assets/134d3bc2-2848-4aaa-afcd-d7476117343e" width="600" height="600" />
 
 Reference tutorial:
 https://cran.r-project.org/web/packages/ggnetwork/vignettes/ggnetwork.html
@@ -26,8 +26,8 @@ https://cran.r-project.org/web/packages/ggnetwork/vignettes/ggnetwork.html
 Required R package: **circlize**
 ### 2.1 Basic chord diagram
 We also visualize the network results in a chord diagram. The width of the band indicates the correlation coefficient between a miRNA and a protein.
-![basic_chord_diagram_example](https://github.com/user-attachments/assets/41212a5a-4718-4f5c-b164-4e5ef8e7ceb0)
-<img src="https://github.com/user-attachments/assets/41212a5a-4718-4f5c-b164-4e5ef8e7ceb0.png" width="600" height="600" />
+
+
 
 
 ### 2.2 Modified chord diagram
@@ -35,9 +35,7 @@ In some cases, we would like to label the names of miRNA and protein in differen
 1. https://jokergoo.github.io/circlize_book/book/the-chorddiagram-function.html
 2. https://r-graph-gallery.com/chord-diagram.html
 
-![modified_chord_diagram_example](https://github.com/user-attachments/assets/c682f59b-1708-4d86-8f62-a140db5a23e8)
-
-<img src="https://github.com/user-attachments/assets/c682f59b-1708-4d86-8f62-a140db5a23e8.png" width="600" height="600" />
+<img src="https://github.com/user-attachments/assets/c682f59b-1708-4d86-8f62-a140db5a23e8" width="600" height="600" />
 
 
 
