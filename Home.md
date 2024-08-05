@@ -6,14 +6,16 @@ A toy example is stored in "**Example_interaction_between_miRNA_and_protein.Rdat
 
 | miRNA | gene_symbol | Coefficient | P-value | Regulation |
 | --- | --- | --- | --- | --- |
-| mmu-miR-381-3p | Pnn | -0.707 | 0.049| up_regulated |
-| mmu-miR-98-5p | Ints2 | -0.784 | 0.021 | down_regulated |
-| mmu-miR-98-5p | Rbpj | -0.843 | 0.008| down_regulated |
+| mmu-miR-1 | gene1 | -0.707 | 0.049| up_regulated |
+| mmu-miR-2 | gene2 | -0.784 | 0.021 | down_regulated |
+| mmu-miR-3 | gene3 | -0.843 | 0.008| down_regulated |
 
 The "Coefficient" indicates the correlation (e.g. Pearson correlation coefficient) between a miRNA and its potential target gene/protein, calculated from an upstream dataset. "Regulation" indicates whether miRNAs are up-regulated or down-regulated in cases.
 
 ## 1. Basic visualization by ggnet2
 Required R package: **GGally**, **ggnet2**, **network**
+
+![network_plot_example](https://github.com/user-attachments/assets/b6ecf1c8-2ba3-4a85-950d-ba7ea4a6ec07)
 
 <img src="https://github.com/BoyanZhou/network-analysis/assets/24690858/1233c594-af18-41e7-b7eb-e0f00b547926.jpeg" width="600" height="600" />
 
