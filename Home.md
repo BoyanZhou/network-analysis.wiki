@@ -1,6 +1,6 @@
 # Network Visualization
 ### Code and example dataset
-A toy example is stored in "**Example_interaction_between_miRNA_and_protein.Rdata**". The corresponding R code can be found in "**network_plot_example.Rmd**".
+A toy example is stored in "**network_plot_example.Rdata**". The corresponding R code can be found in "**network_plot_example.Rmd**".
 
 **Suppose you have a network dataset in the format below**
 
