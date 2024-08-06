@@ -27,7 +27,7 @@ Required R package: **circlize**
 ### 2.1 Basic chord diagram
 We also visualize the network results in a chord diagram. The width of the band indicates the correlation coefficient between a miRNA and a protein.
 
-
+<img src="https://github.com/user-attachments/assets/f2af2852-5b10-44de-977c-4b1683270466" width="500" height="500" />
 
 
 ### 2.2 Modified chord diagram
